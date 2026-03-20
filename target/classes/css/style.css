@@ -1,0 +1,45 @@
+.root {
+    -fx-font-family: "Segoe UI";
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #1e293b;
+    -fx-padding: 20;
+}
+
+.sidebar Button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-pref-width: 180;
+}
+
+.sidebar Button:hover {
+    -fx-background-color: #334155;
+}
+
+/* Cards */
+.card {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1),10,0,0,4);
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+}
+
+.button:hover {
+    -fx-background-color: #2563eb;
+}
+
+/* TextField */
+.text-field, .password-field {
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+}
